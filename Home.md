@@ -1,9 +1,12 @@
-#Welcome to the git-hw-to-fork wiki!
+# Welcome to the git-hw-to-fork wiki!
 
-#This
-##is
-###a
-####paragraph
+Sidebar: this is a paragraph.
+
+# This
+## is
+### not 
+#### a
+##### paragraph
 ___
 Let's create a line break            
 Lit

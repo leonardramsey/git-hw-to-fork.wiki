@@ -28,6 +28,7 @@ Lit
 * it
 ___
 -     This is paragraph 1 of a list item.     This is paragraph 2.
+--------
 
      def testCodeBlock():
          return "Codeblock successfully printed."

@@ -7,3 +7,6 @@
 **I like being bold**
 
 *I'm leaaaaaaaanninnnn' (over)*
+
+`def inlineCode():
+     return "Yeet"`
